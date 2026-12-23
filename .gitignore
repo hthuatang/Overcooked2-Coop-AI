@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.dll
+*.exe
+*.log
+.env*
+.venv/
+.bridge-deps/
+Overcooked_Final*/
+*.pt
+*.pth
+*.jsonl
+!oc2_state/sushi_observations.jsonl
